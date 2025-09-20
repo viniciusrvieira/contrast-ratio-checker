@@ -1,19 +1,19 @@
-export interface IRgb {
+export interface RGB {
     red: number
     green: number
     blue: number
 }
 
-export interface IWcagValidation extends Partial<ICustomValidation> {
+export interface WCAGValidation extends Partial<CustomValidation> {
     WCAG_AA: Boolean
     WCAG_AAA: Boolean
 }
 
-export interface ICustomValidation {
+export interface CustomValidation {
     CUSTOM: Boolean
 }
 
-export interface IValidationOptions {
+export interface ValidationOptions {
     custom?: number | null
     fontSizePx?: number
     bold?: Boolean
